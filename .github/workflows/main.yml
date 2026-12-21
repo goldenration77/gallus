@@ -124,6 +124,6 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.release_tag.outputs.value }}
-          name: Second Shift ${{ steps.release_tag.outputs.value }}
+          name: Gallus ${{ steps.release_tag.outputs.value }}
           generate_release_notes: true
           files: release-assets/*
